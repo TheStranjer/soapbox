@@ -44,6 +44,7 @@ const defaultSettings = {
   explanationBox: true,
   autoloadTimelines: true,
   autoloadMore: true,
+  showListens: true,
   preserveSpoilers: false,
 
   systemFont: false,

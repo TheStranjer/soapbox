@@ -6,6 +6,7 @@ import { FormattedDate, FormattedMessage, useIntl } from 'react-intl';
 import { Link } from 'react-router-dom';
 
 import Account from '@/components/account.tsx';
+import ListenLine from '@/components/listen-line.tsx';
 import StatusContent from '@/components/status-content.tsx';
 import StatusMedia from '@/components/status-media.tsx';
 import StatusReplyMentions from '@/components/status-reply-mentions.tsx';
@@ -126,7 +127,7 @@ const DetailedStatus: React.FC<IDetailedStatus> = ({
       <div ref={node} tabIndex={-1}>
         {renderStatusInfo()}
 
-        <div className='mb-4'>
+        <Stack space={2} className='mb-4'>
           <Account
             key={account.id}
             account={account}
@@ -134,7 +135,9 @@ const DetailedStatus: React.FC<IDetailedStatus> = ({
             hideActions
             approvalStatus={actualStatus.approval_status}
           />
-        </div>
+
+          <ListenLine accountId={account.id} />
+        </Stack>
 
         <StatusReplyMentions status={actualStatus} />
 

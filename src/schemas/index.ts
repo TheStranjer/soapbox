@@ -18,5 +18,6 @@ export { pollSchema, type Poll, type PollOption } from './poll.ts';
 export { relationshipSchema, type Relationship } from './relationship.ts';
 export { relaySchema, type Relay } from './relay.ts';
 export { ruleSchema, adminRuleSchema, type Rule, type AdminRule } from './rule.ts';
+export { scrobbleSchema, type Scrobble } from './scrobble.ts';
 export { tagSchema, type Tag } from './tag.ts';
 export { tombstoneSchema, type Tombstone } from './tombstone.ts';

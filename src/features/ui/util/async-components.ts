@@ -23,6 +23,7 @@ export const Following = lazy(() => import('@/features/following/index.tsx'));
 export const FollowRequests = lazy(() => import('@/features/follow-requests/index.tsx'));
 export const GenericNotFound = lazy(() => import('@/features/generic-not-found/index.tsx'));
 export const FavouritedStatuses = lazy(() => import('@/features/favourited-statuses/index.tsx'));
+export const Listens = lazy(() => import('@/features/listens/index.tsx'));
 export const Blocks = lazy(() => import('@/features/blocks/index.tsx'));
 export const DomainBlocks = lazy(() => import('@/features/domain-blocks/index.tsx'));
 export const Mutes = lazy(() => import('@/features/mutes/index.tsx'));

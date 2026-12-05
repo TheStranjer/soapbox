@@ -197,6 +197,15 @@ const Preferences = () => {
           <SettingToggle settings={settings} settingPath={['expandSpoilers']} onChange={onToggleChange} />
         </ListItem>}
 
+        {features.scrobbles && (
+          <ListItem
+            label={<FormattedMessage id='preferences.fields.show_listens_label' defaultMessage='Show listens on posts' />}
+            hint={<FormattedMessage id='preferences.hints.show_listens' defaultMessage='Show what the author last listened to under their name, if it was in the past week.' />}
+          >
+            <SettingToggle settings={settings} settingPath={['showListens']} onChange={onToggleChange} />
+          </ListItem>
+        )}
+
         <ListItem label={<FormattedMessage id='preferences.fields.autoload_timelines_label' defaultMessage='Automatically load new posts when scrolled to the top of the page' />}>
           <SettingToggle settings={settings} settingPath={['autoloadTimelines']} onChange={onToggleChange} />
         </ListItem>

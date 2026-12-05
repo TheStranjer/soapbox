@@ -20,6 +20,7 @@ import { capitalize } from '@/utils/strings.ts';
 
 import ProfileFamiliarFollowers from './profile-familiar-followers.tsx';
 import ProfileField from './profile-field.tsx';
+import ProfileListens from './profile-listens.tsx';
 import ProfileStats from './profile-stats.tsx';
 
 import type { Account } from '@/schemas/index.ts';
@@ -240,6 +241,8 @@ const ProfileInfoPanel: React.FC<IProfileInfoPanel> = ({ account, username }) =>
         </div>
 
         {ownAccount ? null : <ProfileFamiliarFollowers account={account} />}
+
+        <ProfileListens account={account} />
       </Stack>
 
       {account.fields.length > 0 && (

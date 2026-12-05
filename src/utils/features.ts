@@ -925,6 +925,12 @@ const getInstanceFeatures = (instance: InstanceV1 | InstanceV2) => {
     ]),
 
     /**
+     * Ability to view the listens (scrobbles) of accounts.
+     * @see GET /api/v1/pleroma/accounts/:id/scrobbles
+     */
+    scrobbles: v.software === PLEROMA,
+
+    /**
      * Ability to search statuses from the given account.
      * @see {@link https://docs.joinmastodon.org/methods/search/}
      * @see POST /api/v2/search

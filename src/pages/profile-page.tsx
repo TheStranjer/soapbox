@@ -87,7 +87,7 @@ const ProfilePage: React.FC<IProfilePage> = ({ params, children }) => {
     activeItem = 'profile';
   }
 
-  const showTabs = !['/following', '/followers', '/pins'].some(path => pathname.endsWith(path));
+  const showTabs = !['/following', '/followers', '/pins', '/listens'].some(path => pathname.endsWith(path));
 
   return (
     <>
