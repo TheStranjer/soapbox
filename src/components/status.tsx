@@ -422,22 +422,21 @@ const Status: React.FC<IStatus> = (props) => {
         >
           {renderStatusInfo()}
 
-          <Stack space={2}>
-            <AccountContainer
-              key={actualStatus.account.id}
-              id={actualStatus.account.id}
-              timestamp={actualStatus.created_at}
-              timestampUrl={statusUrl}
-              action={accountAction}
-              hideActions={!accountAction}
-              showEdit={!!actualStatus.edited_at}
-              showProfileHoverCard={hoverable}
-              withLinkToProfile={hoverable}
-              approvalStatus={actualStatus.approval_status}
-              avatarSize={avatarSize}
-            />
+          <AccountContainer
+            key={actualStatus.account.id}
+            id={actualStatus.account.id}
+            timestamp={actualStatus.created_at}
+            timestampUrl={statusUrl}
+            action={accountAction}
+            hideActions={!accountAction}
+            showEdit={!!actualStatus.edited_at}
+            showProfileHoverCard={hoverable}
+            withLinkToProfile={hoverable}
+            approvalStatus={actualStatus.approval_status}
+            avatarSize={avatarSize}
+          >
             <ListenLine accountId={actualStatus.account.id} />
-          </Stack>
+          </AccountContainer>
 
           <div className='status--content-wrapper'>
             <StatusReplyMentions status={actualStatus} hoverable={hoverable} />

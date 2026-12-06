@@ -71,6 +71,7 @@ export interface IAccount {
   emoji?: string;
   emojiUrl?: string;
   note?: string;
+  children?: React.ReactNode;
 }
 
 const Account = ({
@@ -98,6 +99,7 @@ const Account = ({
   emoji,
   emojiUrl,
   note,
+  children,
 }: IAccount) => {
   const overflowRef = useRef<HTMLDivElement>(null);
   const actionRef = useRef<HTMLDivElement>(null);
@@ -268,6 +270,8 @@ const Account = ({
                   className='mr-2 rtl:ml-2 rtl:mr-0 [&_br]:hidden [&_p:first-child]:inline [&_p:first-child]:truncate [&_p]:hidden'
                 />
               )}
+
+              {children}
             </Stack>
           </div>
         </HStack>
